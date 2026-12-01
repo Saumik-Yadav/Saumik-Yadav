@@ -113,13 +113,3 @@ A Machine Learning project focused on personality-based Hogwarts house predictio
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="165"
-    src="https://github-stats-extended.vercel.app/api?username=Saumik-Yadav&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
-  />
-  <img height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Saumik-Yadav&layout=compact&theme=transparent&hide_border=true"
-  />
-</p>
